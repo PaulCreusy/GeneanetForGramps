@@ -158,19 +158,19 @@ msgstr ""
 msgid "No family found whereas there should be one :-("
 msgstr ""
 
-#: src/gfamily.py:237
+#: src/gfamily.py:240
 msgid "No navigable link for a child of %s %s - %s %s (private profile), skipping"
 msgstr ""
 
-#: src/gfamily.py:240
+#: src/gfamily.py:243
 msgid "a child of %s %s and %s %s"
 msgstr ""
 
-#: src/gfamily.py:270
+#: src/gfamily.py:273
 msgid "Stopping exploration for family %s %s - %s %s as there are no more children"
 msgstr ""
 
-#: src/gfamily.py:276
+#: src/gfamily.py:279
 msgid "Stopping exploration for family %s %s - %s %s as we reached level %s"
 msgstr ""
 
@@ -234,39 +234,39 @@ msgstr ""
 msgid "Unable to Initialize Family of %s %s: sex unknown"
 msgstr ""
 
-#: src/gperson.py:541
+#: src/gperson.py:544
 msgid "The father is unknown, the family is created without him"
 msgstr ""
 
-#: src/gperson.py:543
+#: src/gperson.py:546
 msgid "The father was not imported (see the conflicts in the report), skipping"
 msgstr ""
 
-#: src/gperson.py:545
+#: src/gperson.py:548
 msgid "No navigable link for the father (private profile), skipping"
 msgstr ""
 
-#: src/gperson.py:546
+#: src/gperson.py:549
 msgid "the father of %s %s"
 msgstr ""
 
-#: src/gperson.py:557
+#: src/gperson.py:560
 msgid "The mother is unknown, the family is created without her"
 msgstr ""
 
-#: src/gperson.py:559
+#: src/gperson.py:562
 msgid "The mother was not imported (see the conflicts in the report), skipping"
 msgstr ""
 
-#: src/gperson.py:561
+#: src/gperson.py:564
 msgid "No navigable link for the mother (private profile), skipping"
 msgstr ""
 
-#: src/gperson.py:562
+#: src/gperson.py:565
 msgid "the mother of %s %s"
 msgstr ""
 
-#: src/gperson.py:620
+#: src/gperson.py:623
 msgid "Stopping exploration as there are no more parents"
 msgstr ""
 
@@ -398,15 +398,15 @@ msgstr ""
 msgid "Reading the size of the Geneanet tree..."
 msgstr ""
 
-#: src/importer.py:164 src/report.py:64
+#: src/importer.py:165 src/report.py:64
 msgid "Geneanet import stopped"
 msgstr ""
 
-#: src/importer.py:166
+#: src/importer.py:167
 msgid "Geneanet import stopped."
 msgstr ""
 
-#: src/importer.py:169
+#: src/importer.py:170
 msgid "Geneanet import cancelled by the user."
 msgstr ""
 

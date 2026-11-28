@@ -510,6 +510,9 @@ class GPerson(GBase):
         loop = False
         if self.unknown:
             return
+        if not state.first_exploration("parents", self.url, level):
+            LOG.debug(_("Parents of %s %s already explored, skipping"), self.firstname, self.lastname)
+            return
         # Strict "<": level already reflects self's own generation, so
         # stop recursing further once self is at the requested depth -
         # otherwise one extra generation gets fetched (LEVEL=1 would

@@ -137,6 +137,7 @@ def g2gaction(gid, purl):
     if state.progress is None:
         state.progress = ImportProgress()
     report.start().media_enabled = state.media
+    state.explored = {}
     try:
         try:
             state.progress.set_tree_size(_read_tree_size(purl))
