@@ -170,19 +170,19 @@ msgstr "Enfant déjà présent : %s %s"
 msgid "No family found whereas there should be one :-("
 msgstr "Aucune famille trouvée alors qu'il devrait y en avoir une :-("
 
-#: src/gfamily.py:237
+#: src/gfamily.py:240
 msgid "No navigable link for a child of %s %s - %s %s (private profile), skipping"
 msgstr "Pas de lien pour un enfant de %s %s - %s %s (profil privé), ignoré"
 
-#: src/gfamily.py:240
+#: src/gfamily.py:243
 msgid "a child of %s %s and %s %s"
 msgstr "un enfant de %s %s et %s %s"
 
-#: src/gfamily.py:270
+#: src/gfamily.py:273
 msgid "Stopping exploration for family %s %s - %s %s as there are no more children"
 msgstr "Fin de l'exploration de la famille %s %s - %s %s : il n'y a plus d'enfants"
 
-#: src/gfamily.py:276
+#: src/gfamily.py:279
 msgid "Stopping exploration for family %s %s - %s %s as we reached level %s"
 msgstr "Fin de l'exploration de la famille %s %s - %s %s : le niveau %s est atteint"
 
@@ -246,39 +246,39 @@ msgstr "un conjoint de %s %s"
 msgid "Unable to Initialize Family of %s %s: sex unknown"
 msgstr "Impossible de créer la famille de %s %s : sexe inconnu"
 
-#: src/gperson.py:541
+#: src/gperson.py:544
 msgid "The father is unknown, the family is created without him"
 msgstr "Le père est inconnu, la famille est créée sans lui"
 
-#: src/gperson.py:543
+#: src/gperson.py:546
 msgid "The father was not imported (see the conflicts in the report), skipping"
 msgstr "Le père n'a pas été importé (voir les conflits dans le rapport), ignoré"
 
-#: src/gperson.py:545
+#: src/gperson.py:548
 msgid "No navigable link for the father (private profile), skipping"
 msgstr "Pas de lien pour le père (profil privé), ignoré"
 
-#: src/gperson.py:546
+#: src/gperson.py:549
 msgid "the father of %s %s"
 msgstr "le père de %s %s"
 
-#: src/gperson.py:557
+#: src/gperson.py:560
 msgid "The mother is unknown, the family is created without her"
 msgstr "La mère est inconnue, la famille est créée sans elle"
 
-#: src/gperson.py:559
+#: src/gperson.py:562
 msgid "The mother was not imported (see the conflicts in the report), skipping"
 msgstr "La mère n'a pas été importée (voir les conflits dans le rapport), ignorée"
 
-#: src/gperson.py:561
+#: src/gperson.py:564
 msgid "No navigable link for the mother (private profile), skipping"
 msgstr "Pas de lien pour la mère (profil privé), ignoré"
 
-#: src/gperson.py:562
+#: src/gperson.py:565
 msgid "the mother of %s %s"
 msgstr "la mère de %s %s"
 
-#: src/gperson.py:620
+#: src/gperson.py:623
 msgid "Stopping exploration as there are no more parents"
 msgstr "Arrêt de l'exploration, car il n'y a plus de parents"
 
@@ -410,15 +410,15 @@ msgstr "Naissance/décès - Gramps : %(gramps)s / Geneanet : %(geneanet)s (%(url
 msgid "Reading the size of the Geneanet tree..."
 msgstr "Lecture de la taille de l'arbre Geneanet..."
 
-#: src/importer.py:164 src/report.py:64
+#: src/importer.py:165 src/report.py:64
 msgid "Geneanet import stopped"
 msgstr "Import Geneanet interrompu"
 
-#: src/importer.py:166
+#: src/importer.py:167
 msgid "Geneanet import stopped."
 msgstr "Import Geneanet interrompu."
 
-#: src/importer.py:169
+#: src/importer.py:170
 msgid "Geneanet import cancelled by the user."
 msgstr "Import Geneanet annulé par l'utilisateur."
 

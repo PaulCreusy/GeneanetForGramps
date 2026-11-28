@@ -50,9 +50,14 @@ def geneanet_to_gramps(p, level, gid, url):
 
     if not p:
         p = GPerson(level)
-    state.progress.page_started(url, level)
+    # A page already read during this import is not fetched again, and not
+    # counted again in the progress.
+    cached = url in state.pages
+    if not cached:
+        state.progress.page_started(url, level)
     p.from_geneanet(url)
-    state.progress.page_done(p, level, url)
+    if not cached:
+        state.progress.page_done(p, level, url)
     if is_unknown(p.g_firstname, p.g_lastname):
         # A person Geneanet knows nothing about has no date either, so every
         # one of them would be matched with, and merged into, the same Gramps
@@ -137,6 +142,8 @@ def g2gaction(gid, purl):
     if state.progress is None:
         state.progress = ImportProgress()
     report.start().media_enabled = state.media
+    state.explored = {}
+    state.pages = {}
     try:
         try:
             state.progress.set_tree_size(_read_tree_size(purl))

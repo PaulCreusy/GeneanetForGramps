@@ -227,6 +227,9 @@ class GFamily(GBase):
             if not self.family:
                 LOG.error(_("No family found whereas there should be one :-("))
                 return
+            if not state.first_exploration("children", self.family.gramps_id, level):
+                LOG.debug(_("Children of family %s already explored, skipping"), self.family.gramps_id)
+                return
 
             for c in self.g_childref:
                 if not c:

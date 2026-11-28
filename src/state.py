@@ -60,6 +60,27 @@ def close_worker():
         except Exception:
             LOG.debug(_("Failed to close the scraper worker cleanly"), exc_info=True)
         worker_client = None
+explored = {}  # (kind, key) -> lowest level it was explored at, this import
+# Geneanet pages already read during this import (url -> parsed data): a
+# person reached through several paths is only fetched once.
+pages = {}
+
+
+def first_exploration(kind, key, level):
+    """True when the exploration `kind` of `key` (a person's parents, a
+    family's children) has not been done yet during this import at `level`
+    or below. A tree with loops (cousins who married, a person reached both
+    as an ancestor and as a relative of a spouse...) leads to the same
+    persons through many paths: exploring them again from each path made
+    long imports grow exponentially and never end. Exploring again is only
+    useful when the new path leaves more levels to go (a lower level)."""
+    if not key:
+        return True
+    done = explored.get((kind, key))
+    if done is not None and done <= level:
+        return False
+    explored[(kind, key)] = level
+    return True
 
 
 TIMEOUT = 5
