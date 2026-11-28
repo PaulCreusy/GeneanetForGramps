@@ -61,6 +61,9 @@ def close_worker():
             LOG.debug(_("Failed to close the scraper worker cleanly"), exc_info=True)
         worker_client = None
 explored = {}  # (kind, key) -> lowest level it was explored at, this import
+# Geneanet pages already read during this import (url -> parsed data): a
+# person reached through several paths is only fetched once.
+pages = {}
 
 
 def first_exploration(kind, key, level):

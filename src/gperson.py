@@ -95,7 +95,14 @@ class GPerson(GBase):
         if not purl:
             return ()
         try:
-            data = state.get_worker_client().scrape(purl, self._media_directory())
+            data = state.pages.get(purl)
+            if data is None:
+                data = state.get_worker_client().scrape(purl, self._media_directory())
+                state.pages[purl] = state.pages[data['url']] = data
+                for error in data.get('media_errors') or []:
+                    report.current.media_failure(error)
+            else:
+                LOG.debug(_("Page already read during this import: %s"), purl)
         except (GeneanetAccessError, ImportCancelled):
             # Always fatal: never continue parsing a page we could not
             # legitimately reach, as that produces phantom, nameless persons.
@@ -121,8 +128,6 @@ class GPerson(GBase):
             self.g_occupation = data.get('occupation')
             self.g_titles = data.get('titles') or []
             self.g_media = data.get('media') or []
-            for error in data.get('media_errors') or []:
-                report.current.media_failure(error)
             self.spouseref = data['spouseref']
             self.marriagedate = data['marriagedate']
             self.marriageplace = data['marriageplace']
